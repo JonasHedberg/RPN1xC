@@ -5,7 +5,7 @@
    e.g. "https://apps.apple.com/app/rpn-1xc/id1234567890".
    While it is empty, every App Store button reads "Coming Soon".
    ========================================================================== */
-const APP_STORE_URL = "";
+const APP_STORE_URL = "https://apps.apple.com/app/rpn-1xc/id6843621122";
 
 (() => {
   "use strict";

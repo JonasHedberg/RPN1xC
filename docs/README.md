@@ -25,15 +25,11 @@ Questions, bug reports, calculation reports and feature requests are handled in
 
 The site is plain HTML, CSS and JavaScript with no build step, no external fonts, no cookies and no analytics.
 
-## When the app is live
+## App Store
 
-Open `assets/js/site.js` and paste the App Store link into the constant at the top:
+RPN 1xC on the App Store: https://apps.apple.com/app/rpn-1xc/id6843621122
 
-```js
-const APP_STORE_URL = "https://apps.apple.com/app/rpn-1xc/id0000000000";
-```
-
-Every App Store button on the site then links there; until then they read "Coming soon to the App Store". Apple prefers its official badge artwork. If you want to use it, download it from Apple's *App Store Marketing Tools* and replace the buttons marked `data-appstore`.
+The link is written into every App Store button and also set in the constant `APP_STORE_URL` at the top of `assets/js/site.js`. Safari on iPhone and iPad also shows Apple's Smart App Banner (`apple-itunes-app`, app ID 6843621122). Apple prefers its official badge artwork; to use it, download it from Apple's *App Store Marketing Tools* and replace the buttons marked `data-appstore`.
 
 ## Structure
 
